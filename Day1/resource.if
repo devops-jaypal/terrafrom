@@ -9,7 +9,7 @@ resource "aws_instance" "ec2" {
 }
 
 resource "aws_s3_bucket" "s3" {
-    bucket = "jaypaltcloud.space"
+    bucket = "jaypalcloud.space"
     tags = {
       Name = "jaypalcloud.space"
     }
