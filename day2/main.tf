@@ -7,7 +7,6 @@ resource "aws_instance" "ec2" {
     root_block_device {
         volume_size = var.volume_size
         volume_type = var.volume_type
-    
     }
     tag = {
         Name = "my_instance"
