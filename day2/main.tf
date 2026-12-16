@@ -1,6 +1,6 @@
-resource "aws_intence" "ec2" {
+resource "aws_instance" "ec2" {
     ami = var.ami
-    intence_type = var.intence_type
+    instence_type = var.instence_type
     key_name = var.key_name
     vpc_security_group_ids = [var.sg]
     user_data = file ("/root/terrafrom/day2/user_data.sh")
