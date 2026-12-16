@@ -13,4 +13,4 @@ resource "aws_s3_bucket" "s3" {
     tags = {
       Name = "jaypalcloud.space"
     }
-}
+}/
