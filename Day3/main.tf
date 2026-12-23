@@ -6,6 +6,7 @@ resource "aws_security_group" "sg" {
     name = "my_security_group"
     description = "my_security_group"
     vpc_id = data.aws_vpc.default.id 
+}
 
     ingress {
         from_port = 80
@@ -31,7 +32,7 @@ resource "aws_security_group" "sg" {
     tags = {
         Name = "my_security_group"
     }
-}
+
 
 resource "aws_instance" "ec2" {
     ami = var.ami 
